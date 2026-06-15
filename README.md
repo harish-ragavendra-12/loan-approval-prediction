@@ -154,7 +154,7 @@ The project includes:
 ### Clone the Repository
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/harish-ragavendra-12/loan-approval-prediction.git
 cd loan_approval_prediction
 ```
 
